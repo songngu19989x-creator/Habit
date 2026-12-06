@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "habit-tracker",
-      "database_id": "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID",
+      "database_id": "b68182a1-4903-46ef-b270-21b48df555c4",
       "migrations_dir": "database/migrations"
     }
   ],
