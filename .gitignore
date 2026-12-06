@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.wrangler/
+data/
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.tsbuildinfo
